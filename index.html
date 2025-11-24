@@ -4,41 +4,117 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Open+Sans:wght@300;400;600&display=swap" rel="stylesheet">
     <title>Dev Med - Clínica Médica</title>
-    
 </head>
 <body>
     <header>
-        <img class="imgbanner" src="img/banerdevmed0.png">
-        <h1>Clínica Médica - Hospital DevMED</h1>
-        <h3><i>Cuidando do seu "Sistema"</i></h3>
+        <nav class="navbar">
+            <div class="nav-container">
+                <div class="logo">
+                    <img class="imgbanner" src="img/banerdevmed0.png" alt="Hospital DevMED">
+                </div>
+                <ul class="nav-menu">
+                    <li><a href="#home">Início</a></li>
+                    <li><a href="#about">Sobre</a></li>
+                    <li><a href="#services">Serviços</a></li>
+                    <li><a href="#contact">Contato</a></li>
+                </ul>
+                <div class="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </nav>
     </header>
-    <br>
-    <div class="content">
-        <img class="imgcontent1" src="img/devmedimagem1.png">
 
-        <div class="text-container">
-            <p>O Hospital DevMED conta com as maiores tecnologias já desenvolvidas no Século XXI.<br>
-            Somos pioneiros nos cuidados ao paciente utilizando tecnologia automatizada de ponta. <br></p>
-
-            <p>Da equipe de limpeza ao médico cirurgião, você conta com robôs superdesenvolvidos e <br>
-            capacitados para exercer a função ao qual foram programados. <br>
-            Mas não se preocupe! temos um time de humanos dedicados e prontamente treinados por trás de tudo.</p>
-            
-            <p>Fundado por Thiago Paixão, em Dezembro de 2026, o Hospital DevMED teve financiamento de ONGs (Órgãos não Governamentais)
-                e rapidamente se tornou um hub de inovação médica global. Fomos os primeiros a realizar cirurgias
-                minimamente invasivas com assistência de IA de sétima geração, e hoje somos referência em tratamentos genéticos personalizados.
-                Nossa infraestrutura modular permite atualizações constantes, garantindo que nossos pacientes sempre recebam o que há de mais
-                recente no campo da medicina e engenharia.</p>
-            
-                <p><strong>Faça parte deste time você também e venha transformar a medicina conosco!</strong></p>
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <h1>Clínica Médica - Hospital DevMED</h1>
+            <h3><i>Cuidando do seu "Sistema"</i></h3>
+            <p>Tecnologia de ponta e cuidado humano em perfeita sintonia</p>
+            <button class="cta-button">Agende uma Consulta</button>
         </div>
-    </div>
+    </section>
 
-    <div class="footer">
+    <main class="content">
+        <section class="about-section" id="about">
+            <div class="container">
+                <div class="about-content">
+                    <div class="about-image">
+                        <img class="imgcontent1" src="img/devmedimagem1.png" alt="Tecnologia Hospital DevMED">
+                    </div>
+                    <div class="about-text">
+                        <h2>Inovação em Medicina</h2>
+                        <p>O Hospital DevMED conta com as maiores tecnologias já desenvolvidas no Século XXI. Somos pioneiros nos cuidados ao paciente utilizando tecnologia automatizada de ponta.</p>
+                        
+                        <p>Da equipe de limpeza ao médico cirurgião, você conta com robôs superdesenvolvidos e capacitados para exercer a função ao qual foram programados. Mas não se preocupe! Temos um time de humanos dedicados e prontamente treinados por trás de tudo.</p>
+                        
+                        <p>Fundado por Thiago Paixão, em Dezembro de 2026, o Hospital DevMED teve financiamento de ONGs (Órgãos não Governamentais) e rapidamente se tornou um hub de inovação médica global. Fomos os primeiros a realizar cirurgias minimamente invasivas com assistência de IA de sétima geração, e hoje somos referência em tratamentos genéticos personalizados.</p>
+                        
+                        <p>Nossa infraestrutura modular permite atualizações constantes, garantindo que nossos pacientes sempre recebam o que há de mais recente no campo da medicina e engenharia.</p>
+                        
+                        <p><strong>Faça parte deste time você também e venha transformar a medicina conosco!</strong></p>
+                    </div>
+                </div>
+            </div>
+        </section>
 
-    </div>
+        <section class="services-section" id="services">
+            <div class="container">
+                <h2>Nossos Serviços</h2>
+                <div class="services-grid">
+                    <div class="service-card">
+                        <div class="service-icon">🤖</div>
+                        <h3>Cirurgia Robótica</h3>
+                        <p>Procedimentos minimamente invasivos com precisão milimétrica.</p>
+                    </div>
+                    <div class="service-card">
+                        <div class="service-icon">🧬</div>
+                        <h3>Terapia Genética</h3>
+                        <p>Tratamentos personalizados baseados no seu DNA.</p>
+                    </div>
+                    <div class="service-card">
+                        <div class="service-icon">🧠</div>
+                        <h3>IA Diagnóstica</h3>
+                        <p>Diagnósticos precisos com inteligência artificial de última geração.</p>
+                    </div>
+                    <div class="service-card">
+                        <div class="service-icon">📊</div>
+                        <h3>Monitoramento Contínuo</h3>
+                        <p>Acompanhamento 24/7 com sensores de última geração.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
 
+    <footer class="footer" id="contact">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Hospital DevMED</h3>
+                    <p>Av. Inovação, 2026 - Tecnópolis</p>
+                    <p>São Paulo - SP, 01234-567</p>
+                </div>
+                <div class="footer-section">
+                    <h3>Contato</h3>
+                    <p>Telefone: (11) 3456-7890</p>
+                    <p>Email: contato@devmed.com.br</p>
+                </div>
+                <div class="footer-section">
+                    <h3>Horário de Funcionamento</h3>
+                    <p>Segunda a Sexta: 24 horas</p>
+                    <p>Sábados e Domingos: 24 horas</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2023 Hospital DevMED. Todos os direitos reservados.</p>
+            </div>
+        </div>
+    </footer>
 
+    <script src="script.js"></script>
 </body>
 </html>
